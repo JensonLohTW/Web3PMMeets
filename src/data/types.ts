@@ -4,6 +4,7 @@
 export interface SlideContentData {
   title: string;
   subtitle?: string;
+  tag?: string;
   bullets?: string[];
   highlights?: string[];
   stats?: Array<{
