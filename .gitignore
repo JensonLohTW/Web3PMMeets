@@ -43,3 +43,7 @@ next-env.d.ts
 # IDE
 .idea
 
+
+# Docs to exclude
+Web3_Docs
+Web3 影響力行銷撮合平台 - 市場研究篇深度講稿.md
