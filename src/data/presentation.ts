@@ -104,11 +104,7 @@ const baseSlides: Record<string, SlideContentData> = {
   qa: {
     title: "Q&A",
     subtitle: "感謝聆聽，期待您的提問！",
-    bullets: [
-      "市場研究相關：競品差異、機會點",
-      "平台設計相關：撮合邏輯、商業模式",
-      "技術方案相關：算法選型、風控策略",
-    ],
+
   },
 };
 
